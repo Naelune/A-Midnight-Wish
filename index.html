@@ -1,0 +1,615 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Merry Christmas</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Noto+Sans+Thai:wght@400;500;600&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+<!-- WELCOME SCREEN -->
+<section id="welcome-scene" class="screen">
+
+    <div id="welcome-content">
+
+        <div class="welcome-kicker">
+            <span>✧</span>
+            <span>A LITTLE NOTE FOR YOU</span>
+            <span>✧</span>
+        </div>
+
+        <div class="welcome-divider"></div>
+
+        <h1>
+            A Little Christmas Surprise
+        </h1>
+
+        <p class="welcome-description">
+            Something special is waiting for you.
+        </p>
+
+        <button id="open-gift-button">
+            <span>Open Your Gift</span>
+            <span class="button-star">✧</span>
+        </button>
+
+        <p id="fullscreen-hint">
+            For the best experience, press F11 to enjoy this surprise in full screen.
+        </p>
+
+    </div>
+
+</section>
+
+    <!-- CHRISTMAS INTRO SCENE -->
+<section id="christmas-intro-scene" class="screen hidden">
+
+    <div id="intro-room">
+
+        <!-- BACKGROUND -->
+        <img
+            src="Rendered Images/background-art.JPG"
+            id="intro-background"
+            alt=""
+        >
+
+        <!-- MOUSE CHARACTER -->
+        <img
+            src="Rendered Images/mouse-art.png"
+            id="intro-mouse"
+            alt=""
+        >
+
+        <!-- PIG CHARACTER -->
+        <img
+            src="Rendered Images/pig-1-art.png"
+            id="intro-pig"
+            alt=""
+        >
+
+        <!-- TWO STARS -->
+        <div id="intro-stars">
+
+            <img
+                src="Rendered Images/radio-bubble.png"
+                id="intro-radio-star"
+                alt=""
+            >
+
+            <img
+                src="Rendered Images/books-bubble.png"
+                id="intro-books-star"
+                alt=""
+            >
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- INTRO SCREEN -->
+<section id="intro-screen" class="screen hidden"> 
+
+    <div id="golden-stardust"></div>
+
+    <h1 id="christmas-message">
+        <span>M</span><span>e</span><span>r</span><span>r</span><span>y</span>
+        <span class="letter-space"></span>
+        <span>C</span><span>h</span><span>r</span><span>i</span>
+        <span>s</span><span>t</span><span>m</span><span>a</span><span>s</span>
+    </h1>
+
+</section>
+
+    <!-- MAIN CHRISTMAS ROOM -->
+    <main id="main-scene" class="screen hidden">
+
+        <div id="room-camera">
+
+            <!-- ROOM BACKGROUND LAYERS -->
+            <div id="room-background">
+
+                <img
+                    src="Rendered Images/christmas-dark.png"
+                    id="room-dark"
+                    class="room-layer"
+                    alt=""
+                >
+
+                <img
+                    src="Rendered Images/christmas-dimlight.png"
+                    id="room-dimlight"
+                    class="room-layer"
+                    alt=""
+                >
+
+                <img
+                    src="Rendered Images/christmas-light.png"
+                    id="room-light"
+                    class="room-layer"
+                    alt=""
+                >
+
+            </div>
+
+
+            <!-- WARM GOLDEN LIGHT EFFECT -->
+            <div id="golden-glow"></div>
+
+
+            <!-- FLOATING BUBBLES -->
+            <div id="bubble-container">
+
+            <button class="bubble" id="radio-bubble" data-section="radio">
+             <span class="bubble-surface">
+               <img src="Rendered Images/radio-bubble.png">
+             </span>
+            </button>
+
+
+            <button class="bubble" id="books-bubble" data-section="books">
+             <span class="bubble-surface">
+               <img src="Rendered Images/books-bubble.png">
+             </span>
+            </button>
+
+
+            </div>
+
+        </div>
+
+    </main>
+
+
+<!-- =====================================
+     NEW YEAR BONUS SCENE
+===================================== -->
+
+<main id="new-year-bonus-scene" class="screen hidden">
+
+    <!-- Christmas Clock Phase -->
+    <div id="new-year-clock-phase">
+
+        <div id="new-year-clock">
+
+            <!-- Central Star Emergence Effect -->
+    <div id="new-year-star-emergence">
+    <div class="star-emergence-core"></div>
+    <div class="star-emergence-ring ring-1"></div>
+    <div class="star-emergence-ring ring-2"></div>
+    <div class="star-emergence-ring ring-3"></div>
+</div>
+
+            <!-- 12 Gift Icons: Clock Numbers -->
+            <div id="new-year-clock-numbers">
+
+                <img src="assets/images/gift-icon.png" class="clock-number number-1" alt="">
+                <img src="assets/images/gift-icon.png" class="clock-number number-2" alt="">
+                <img src="assets/images/gift-icon.png" class="clock-number number-3" alt="">
+                <img src="assets/images/gift-icon.png" class="clock-number number-4" alt="">
+                <img src="assets/images/gift-icon.png" class="clock-number number-5" alt="">
+                <img src="assets/images/gift-icon.png" class="clock-number number-6" alt="">
+                <img src="assets/images/gift-icon.png" class="clock-number number-7" alt="">
+                <img src="assets/images/gift-icon.png" class="clock-number number-8" alt="">
+                <img src="assets/images/gift-icon.png" class="clock-number number-9" alt="">
+                <img src="assets/images/gift-icon.png" class="clock-number number-10" alt="">
+                <img src="assets/images/gift-icon.png" class="clock-number number-11" alt="">
+                <img src="assets/images/gift-icon.png" class="clock-number number-12" alt="">
+
+            </div>
+
+            <!-- Large Central Star: Rotating in Place -->
+            <div id="new-year-star-hand">
+                <img
+                    id="new-year-star"
+                    src="assets/images/gift-icon.png"
+                    alt=""
+                >
+            </div>
+
+        </div>
+
+    </div>
+
+
+    <!-- Final Bell: Complete Darkness -->
+    <div id="new-year-blackout"></div>
+
+
+    <!-- New Year's Night Sky: Future Phase -->
+    <div id="new-year-sky">
+
+        <div id="new-year-aurora"></div>
+
+        <!-- =====================================
+             RESONANCE LIGHT WAVES
+        ===================================== -->
+
+<div id="new-year-resonance-waves">
+    <div class="resonance-wave wave-1"></div>
+    <div class="resonance-wave wave-2"></div>
+    <div class="resonance-wave wave-3"></div>
+</div>
+
+        <div id="new-year-scattered-stars">
+
+            <div class="scattered-star star-1"></div>
+            <div class="scattered-star star-2"></div>
+            <div class="scattered-star star-3"></div>
+            <div class="scattered-star star-4"></div>
+            <div class="scattered-star star-5"></div>
+            <div class="scattered-star star-6"></div>
+            <div class="scattered-star star-7"></div>
+            <div class="scattered-star star-8"></div>
+            <div class="scattered-star star-9"></div>
+            <div class="scattered-star star-10"></div>
+            <div class="scattered-star star-11"></div>
+            <div class="scattered-star star-12"></div>
+
+        </div>
+
+        <div id="new-year-resonance-star-pulse">
+        <img
+            id="new-year-resonance-star"
+            src="assets/images/gift-icon.png"
+            alt=""
+        >
+        </div>
+
+        <!-- =====================================
+           STAR LIGHT DISPERSION
+        ===================================== -->
+
+<div id="new-year-star-light"></div>
+<div id="new-year-light-bloom"></div>
+
+
+        <!-- =====================================
+           STAR WISH POEM
+        ===================================== -->
+
+    <div id="constellation-poem-frame" aria-hidden="true">
+    <svg
+        viewBox="0 0 1000 700"
+        preserveAspectRatio="none"
+        xmlns="http://www.w3.org/2000/svg"
+    >
+        <defs>
+            <filter id="constellation-glow">
+                <feGaussianBlur stdDeviation="3.5" result="blur"/>
+                <feMerge>
+                    <feMergeNode in="blur"/>
+                    <feMergeNode in="SourceGraphic"/>
+                </feMerge>
+            </filter>
+        </defs>
+
+        <path
+    class="constellation-line"
+    d="M 80 85 H 920 V 615 H 80 Z"
+/>
+
+        <path
+    class="constellation-line constellation-inner-line"
+    d="M 100 105 H 900 V 595 H 100 Z"
+/>
+
+        <!-- Stars decorating the rectangular frame -->
+        <g class="constellation-nodes">
+
+    <!-- TOP EDGE -->
+    <circle cx="120" cy="85" r="3"/>
+    <circle cx="310" cy="85" r="2.5"/>
+    <circle cx="500" cy="85" r="3.5"/>
+    <circle cx="690" cy="85" r="2.5"/>
+    <circle cx="880" cy="85" r="3"/>
+
+    <!-- RIGHT EDGE -->
+    <circle cx="920" cy="220" r="3"/>
+    <circle cx="920" cy="350" r="2.5"/>
+    <circle cx="920" cy="480" r="3"/>
+
+    <!-- BOTTOM EDGE -->
+    <circle cx="880" cy="615" r="3"/>
+    <circle cx="690" cy="615" r="2.5"/>
+    <circle cx="500" cy="615" r="3.5"/>
+    <circle cx="310" cy="615" r="2.5"/>
+    <circle cx="120" cy="615" r="3"/>
+
+    <!-- LEFT EDGE -->
+    <circle cx="80" cy="480" r="3"/>
+    <circle cx="80" cy="350" r="2.5"/>
+    <circle cx="80" cy="220" r="3"/>
+
+    <!-- CORNER ACCENTS -->
+    <circle cx="80" cy="85" r="4"/>
+    <circle cx="920" cy="85" r="4"/>
+    <circle cx="920" cy="615" r="4"/>
+    <circle cx="80" cy="615" r="4"/>
+
+</g>
+    </svg>
+</div>
+
+
+<div id="star-wish-frame" class="star-wish-frame">
+
+<div id="star-wish-thai" class="poem-language">
+
+    <p>
+        ทุกคราที่แหงนมองดวงดาวบนฟากฟ้า
+        ฉันมักเฝ้ารอคำอธิษฐานสักบทจะเดินทางมาถึง
+        เพื่อฝากถ้อยคำเหล่านั้นให้หมู่ดาวได้สดับฟัง
+    </p>
+
+    <p>
+        จนกระทั่งเธอปรากฏกาย
+        นับแต่นั้น แม้โลกยังหมุน ฤดูกาลยังผันผ่าน
+        และดวงดาวยังเลือนลับไปกับรุ่งอรุณ
+        ทว่าบางสิ่งในใจกลับแปรเปลี่ยนอย่างมิอาจย้อนคืน
+    </p>
+
+    <p>
+        ฉันเริ่มเฝ้ารอวันพรุ่งนี้
+        มีเรื่องราวเล็กน้อยระหว่างวันอยากเก็บไว้เล่า
+        มีรอยยิ้มที่ผลิบานเพียงยามนึกถึงเธอ
+        และมีชื่อหนึ่งที่ปรารถนาจะให้ปรากฏอยู่ในทุกบทของเรื่องราวนับจากนี้
+    </p>
+
+    <p>
+        หากคริสต์มาสคือฤดูกาลแห่งคำอธิษฐาน
+        ฉันคงมิปรารถนาสิ่งใดจากหมู่ดาวมากมาย
+        เพียงขอให้โชคชะตาเมตตา
+        ทอเส้นทางของเราให้บรรจบกันครั้งแล้วครั้งเล่า
+        แม้กาลเวลาจะพัดพาเราไปไกลเพียงใด
+    </p>
+
+    <p>
+        เพราะในบรรดาคำปรารถนาทั้งปวงที่โลกอาจมอบให้
+        การได้พบเธอในวันพรุ่งนี้
+        และมีเธออยู่ในวันถัดไป
+        ก็นับเป็นพรอันประเสริฐเกินกว่าคำอธิษฐานอื่นใด
+    </p>
+
+</div>
+
+
+
+    <div id="star-wish-english" class="poem-language">
+
+        <p>
+            Whenever I gaze upon the stars scattered across
+            the night sky, I find myself waiting for a wish
+            to find its way to me, so that I may entrust
+            those words to the heavens and let the stars
+            bear witness to them.
+        </p>
+
+        <p>
+            And then, you appeared.
+            Since that moment, though the world continued
+            to turn, the seasons continued to change,
+            and the stars continued to fade with the coming
+            of dawn, something within my heart had changed
+            in a way that could never be undone.
+        </p>
+
+        <p>
+            I began to look forward to tomorrow.
+            I found little moments throughout the day
+            that I wished to save and tell you about.
+            I found smiles that blossomed only at the thought
+            of you, and one name I wished to see written
+            into every chapter of the stories yet to come.
+        </p>
+
+        <p>
+            If Christmas is a season for wishes,
+            then I would ask nothing of the countless stars above,
+            save that fate might be kind enough to weave
+            our paths together, again and again,
+            no matter how far the passage of time may carry us.
+        </p>
+
+        <p>
+            For among all the blessings this world could ever bestow,
+            to find you in tomorrow, and to have you beside me
+            in all the days that follow, would be a blessing
+            more precious than any wish I could ever make.
+        </p>
+
+    </div>
+
+    <!-- ==========================================
+     HAPPY NEW YEAR FINAL MESSAGE
+========================================== -->
+
+<div id="new-year-final-message" class="poem-language">
+
+    <h2 class="final-message-title">
+        Happy New Year
+    </h2>
+
+    <p class="final-message-thai-title">
+        สุขสันต์วันปีใหม่
+    </p>
+
+    <div class="final-message-body">
+
+        <p>
+            The stars have found their places, and another year has come to an end.
+        </p>
+
+        <p>
+            ดวงดาวต่างพบตำแหน่งของตน และอีกหนึ่งปีก็ได้เดินทางมาถึงปลายทางแล้ว
+        </p>
+
+        <p>
+            Thank you for being part of this little universe.
+        </p>
+
+        <p>
+            ขอบคุณที่เข้ามาเป็นส่วนหนึ่งของจักรวาลเล็ก ๆ แห่งนี้
+        </p>
+
+        <p>
+            Until the next chapter, wherever the stars may lead us ✧
+        </p>
+
+        <p>
+            แล้วพบกันในบทต่อไป ไม่ว่าดวงดาวจะนำพาเราไปยังแห่งหนใด ✧
+        </p>
+
+    </div>
+
+</div>
+
+    <button id="star-wish-next-button" type="button" aria-label="Continue">
+    ✧
+</button>
+    <button id="constellation-continue-button" type="button">
+    ✧ Happy New Year ✧
+</button>
+
+</div>
+
+
+<!-- =====================================
+     STAR WISH AUDIO
+===================================== -->
+
+<audio
+    id="star-wish-thai-audio"
+    src="assets/audio/star-wish-thai.mp3"
+    preload="auto">
+</audio>
+
+<audio
+    id="star-wish-english-audio"
+    src="assets/audio/star-wish-eng.mp3"
+    preload="auto">
+</audio>
+
+    </div>
+
+</main>
+
+<!-- END NEW YEAR BONUS SCENE -->
+
+
+
+    <!-- SECTION TRANSITION -->
+    <div id="transition-overlay"></div>
+
+    <div id="radio-transition-overlay"></div>
+
+
+    <!-- SECTION CONTENT -->
+    <main id="content-scene" class="screen hidden">
+        <div id="section-content">
+           
+        <section id="radio-station" class="radio-station-scene">
+
+        <img
+        src="Rendered Images/radio-station.png"
+        alt="Radio Station"
+        class="radio-station-art"
+    >
+
+    <div id="radio-subtitles">
+    <p id="subtitle-english"></p>
+    <p id="subtitle-thai"></p>
+</div>
+
+<audio id="radio-audio" preload="auto"></audio>
+
+    <div id="radio-controls">
+        <button id="radio-action-button" class="radio-action-button">
+            TUNE IN
+        </button>
+    </div>
+
+</section>
+        </div>
+
+
+<section id="journal-room" class="journal-room-scene hidden">
+
+    <!-- TABLE BACKGROUND -->
+    <img
+        src="Rendered Images/journal-background.png"
+        id="journal-background"
+        alt=""
+    >
+
+    <!-- INTERACTIVE OBJECTS -->
+    <div id="journal-objects">
+
+        <button class="journal-object" id="journal-item" data-entry="0">
+            <img src="Rendered Images/journal-card.png" alt="Journal">
+        </button>
+
+        <button class="journal-object" id="notebook-1-item" data-entry="1">
+            <img src="Rendered Images/notebook-1.png" alt="Notebook 1">
+        </button>
+
+        <button class="journal-object" id="notebook-2-item" data-entry="2">
+            <img src="Rendered Images/notebook-2.png" alt="Notebook 2">
+        </button>
+
+        <button class="journal-object" id="letter-item" data-entry="3">
+            <img src="Rendered Images/letter-envelope.png" alt="Letter">
+        </button>
+
+    </div>
+
+    <!-- READING OVERLAY -->
+    <div id="journal-reading-overlay">
+
+        <div id="journal-reading-content">
+
+            <button
+            id="journal-close-button"
+            data-click-sound="paper"
+            aria-label="Close"
+        >
+            &times;
+        </button>
+
+            <img id="journal-entry-image" src="" alt="Journal entry">
+
+        </div>
+
+    </div>
+
+    <button id="journal-return-button">
+    RETURN
+</button>
+
+</section>
+
+    </main>
+
+
+    <div id="custom-cursor"></div>
+
+    <div id="star-cursor">
+    <img src="assets/images/gift-icon.png" alt="">
+    </div>
+
+    <div id="custom-cursor"></div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
