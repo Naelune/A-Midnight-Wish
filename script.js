@@ -1466,10 +1466,10 @@ const journalReadingOverlay = document.getElementById("journal-reading-overlay")
 const journalCloseButton = document.getElementById("journal-close-button");
 
 const journalEntries = [
-    "Rendered Images/card-1.jpg",
-    "Rendered Images/card-2.jpg",
-    "Rendered Images/card-3.jpg",
-    "Rendered Images/card-4.jpg"
+    "Rendered Images/card-1.JPG",
+    "Rendered Images/card-2.JPG",
+    "Rendered Images/card-3.JPG",
+    "Rendered Images/card-4.JPG"
 ];
 
 let journalHasOpened = false;
