@@ -637,7 +637,7 @@ async function startExperience() {
     // =================================
 
     // Reset character images
-    introPig.src = "Rendered Images/pig-1-art.png";
+    introPig.src = "Rendered Images/pig-1-art.PNG";
 
     // Remove previous animation classes
     introPig.classList.remove("is-walking");
